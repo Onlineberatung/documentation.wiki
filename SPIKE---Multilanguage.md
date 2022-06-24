@@ -19,7 +19,7 @@
 * multilanguage support out of the box, can be set via url param ?lang=fr&jwt=...
 * available languages: https://github.com/jitsi/jitsi-meet/blob/master/lang/languages.json
  
-**All other places are in the frontend **
+**All other places are in the frontend**
 
 ## Language change
 * save the selected language (inside app)
